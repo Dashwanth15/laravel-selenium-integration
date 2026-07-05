@@ -1,0 +1,8 @@
+{
+    "python.defaultInterpreterPath": "C:\\xampp\\htdocs\\Laravel_Internship_Assignment\\python311\\python.exe",
+    "python.pythonPath": "C:\\xampp\\htdocs\\Laravel_Internship_Assignment\\python311\\python.exe",
+    "python.analysis.extraPaths": [
+        "C:\\xampp\\htdocs\\Laravel_Internship_Assignment\\python311\\Lib\\site-packages"
+    ],
+    "python.analysis.pythonPath": "C:\\xampp\\htdocs\\Laravel_Internship_Assignment\\python311\\python.exe"
+}

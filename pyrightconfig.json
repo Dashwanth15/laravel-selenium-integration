@@ -1,0 +1,22 @@
+{
+    "pythonVersion": "3.11",
+    "pythonPlatform": "Windows",
+    "venvPath": "C:\\xampp\\htdocs\\Laravel_Internship_Assignment",
+    "extraPaths": [
+        "C:\\xampp\\htdocs\\Laravel_Internship_Assignment\\python311\\Lib\\site-packages",
+        "C:\\xampp\\htdocs\\Laravel_Internship_Assignment\\python311\\Lib",
+        "C:\\xampp\\htdocs\\Laravel_Internship_Assignment\\python311"
+    ],
+    "include": [
+        "selenium_login.py"
+    ],
+    "exclude": [
+        "python311",
+        "main-laravel/vendor",
+        "main-laravel/node_modules"
+    ],
+    "typeCheckingMode": "basic",
+    "useLibraryCodeForTypes": true,
+    "reportMissingImports": "none",
+    "reportMissingModuleSource": "none"
+}
